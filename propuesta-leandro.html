@@ -1,0 +1,1724 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Documento Estratégico — Leandro Arboleda Ospina · Marquetalia 2027</title>
+<meta name="description" content="Plan de construcción de figura pública y arquitectura digital para la candidatura a la Alcaldía de Marquetalia, periodo 2028–2031.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --agro: #AFAC4C;
+    --agro-deep: #8E8B3A;
+    --moss: #3D4A1F;
+    --moss-dark: #2A3215;
+    --cream: #F5F1E4;
+    --cream-warm: #E8DFC4;
+    --paper: #FBF8EE;
+    --earth: #2A2418;
+    --bronze: #7A6533;
+    --bronze-light: #A08948;
+    --ink: #1A1610;
+    --line: rgba(26, 22, 16, 0.12);
+    --line-strong: rgba(26, 22, 16, 0.28);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection { background: var(--agro); color: var(--moss-dark); }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.35;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E");
+    mix-blend-mode: multiply;
+  }
+
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px;
+    position: relative;
+    z-index: 2;
+  }
+
+  /* TOPBAR */
+  .topbar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(180deg, rgba(245, 241, 228, 0.92) 0%, rgba(245, 241, 228, 0) 100%);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  .topbar-left, .topbar-right {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+  .topbar-left { color: var(--moss); }
+  .topbar-right { color: var(--bronze); display: flex; align-items: center; gap: 10px; }
+
+  .topbar-dot {
+    width: 6px; height: 6px;
+    background: var(--agro);
+    border-radius: 50%;
+    animation: pulse 2.4s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.8); }
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    padding: 140px 0 100px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-meta-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--bronze);
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .lockup {
+    margin: 60px 0 60px;
+    position: relative;
+  }
+
+  .lockup-name-top {
+    font-family: 'Instrument Serif', serif;
+    font-weight: 400;
+    font-size: clamp(54px, 9vw, 120px);
+    line-height: 0.85;
+    letter-spacing: -0.02em;
+    color: var(--moss);
+    font-style: italic;
+  }
+
+  .lockup-divider {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 16px 0;
+    width: 100%;
+    max-width: 720px;
+  }
+
+  .lockup-line { flex: 1; height: 1px; background: var(--moss); }
+  .lockup-dot { width: 8px; height: 8px; background: var(--agro); border-radius: 50%; flex-shrink: 0; }
+
+  .lockup-name-bottom {
+    font-family: 'Instrument Serif', serif;
+    font-weight: 400;
+    font-size: clamp(80px, 14vw, 200px);
+    line-height: 0.85;
+    letter-spacing: -0.04em;
+    color: var(--moss-dark);
+  }
+
+  .lockup-tagline {
+    margin-top: 24px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--bronze);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .lockup-tagline span:first-child { color: var(--agro-deep); }
+
+  .hero-statement {
+    max-width: 880px;
+    font-family: 'Instrument Serif', serif;
+    font-weight: 400;
+    font-size: clamp(28px, 4vw, 44px);
+    line-height: 1.25;
+    color: var(--ink);
+    margin: 60px 0 0;
+    letter-spacing: -0.01em;
+  }
+
+  .hero-statement em { font-style: italic; color: var(--moss); }
+
+  .hero-statement .agro-mark {
+    background: var(--agro);
+    padding: 0 12px;
+    color: var(--moss-dark);
+    font-style: italic;
+  }
+
+  .hero-info {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    border-top: 1px solid var(--line-strong);
+    padding-top: 32px;
+  }
+
+  .hero-info-item .label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--bronze);
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  .hero-info-item .value {
+    font-family: 'Instrument Serif', serif;
+    font-size: 19px;
+    color: var(--moss-dark);
+    line-height: 1.2;
+  }
+
+  .topo-deco {
+    position: absolute;
+    bottom: 0;
+    right: -80px;
+    width: 600px;
+    opacity: 0.18;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* SECCIONES BASE */
+  section { padding: 130px 0; position: relative; }
+
+  .section-eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--bronze);
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .section-eyebrow .num { color: var(--agro-deep); font-weight: 500; }
+  .section-eyebrow::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+    max-width: 240px;
+  }
+
+  .section-title {
+    font-family: 'Instrument Serif', serif;
+    font-weight: 400;
+    font-size: clamp(40px, 6vw, 72px);
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: var(--moss-dark);
+    margin-bottom: 56px;
+    max-width: 900px;
+  }
+
+  .section-title em { font-style: italic; color: var(--moss); }
+
+  /* SISTEMA VISUAL */
+  .sistema {
+    background: var(--paper);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .sistema-intro {
+    max-width: 760px;
+    font-family: 'Instrument Serif', serif;
+    font-size: 22px;
+    line-height: 1.5;
+    color: var(--moss-dark);
+    margin-bottom: 80px;
+  }
+
+  .sistema-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+  }
+
+  .panel {
+    background: var(--cream);
+    border: 1px solid var(--line-strong);
+    padding: 40px;
+  }
+
+  .panel-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--bronze);
+    margin-bottom: 24px;
+  }
+
+  .panel-title {
+    font-family: 'Instrument Serif', serif;
+    font-size: 32px;
+    line-height: 1.1;
+    color: var(--moss-dark);
+    margin-bottom: 32px;
+    font-style: italic;
+  }
+
+  .palette-stack { display: flex; flex-direction: column; }
+
+  .palette-row {
+    display: grid;
+    grid-template-columns: 80px 1fr auto;
+    align-items: center;
+    gap: 20px;
+    padding: 14px 0;
+    border-top: 1px solid var(--line);
+  }
+  .palette-row:last-child { border-bottom: 1px solid var(--line); }
+
+  .swatch { width: 60px; height: 60px; border: 1px solid var(--line); }
+
+  .palette-info .name {
+    font-family: 'Instrument Serif', serif;
+    font-size: 17px;
+    color: var(--moss-dark);
+    margin-bottom: 2px;
+  }
+
+  .palette-info .role {
+    font-size: 12px;
+    color: var(--bronze);
+    line-height: 1.3;
+  }
+
+  .palette-hex {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--ink);
+    letter-spacing: 0.05em;
+  }
+
+  .typo-block {
+    padding: 20px 0;
+    border-top: 1px solid var(--line);
+  }
+  .typo-block:first-of-type { border-top: none; padding-top: 0; }
+  .typo-block:last-of-type { padding-bottom: 0; }
+
+  .typo-sample { margin-bottom: 10px; color: var(--moss-dark); }
+
+  .typo-1 {
+    font-family: 'Instrument Serif', serif;
+    font-size: 48px;
+    line-height: 0.9;
+    font-style: italic;
+  }
+  .typo-2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 1.2;
+  }
+  .typo-3 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    letter-spacing: 0.05em;
+  }
+
+  .typo-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--bronze);
+  }
+
+  /* MENSAJE / SLOGANS */
+  .mensaje { background: var(--cream); padding: 140px 0; }
+
+  .slogans-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 48px;
+  }
+
+  .slogan-card {
+    background: var(--paper);
+    border: 1px solid var(--line-strong);
+    padding: 40px 32px;
+    transition: all 0.4s ease;
+  }
+
+  .slogan-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--agro-deep);
+    box-shadow: 0 24px 48px rgba(26, 22, 16, 0.08);
+  }
+
+  .slogan-card.primary {
+    background: var(--moss-dark);
+    color: var(--cream);
+    border-color: var(--moss-dark);
+  }
+
+  .slogan-tier {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--bronze);
+    margin-bottom: 32px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .slogan-card.primary .slogan-tier { color: var(--agro); }
+
+  .slogan-tier-num { color: var(--agro-deep); font-weight: 500; }
+  .slogan-card.primary .slogan-tier-num { color: var(--agro); }
+
+  .slogan-text {
+    font-family: 'Instrument Serif', serif;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 1.15;
+    color: var(--moss-dark);
+    margin-bottom: 32px;
+    min-height: 110px;
+    letter-spacing: -0.01em;
+  }
+
+  .slogan-card.primary .slogan-text { color: var(--cream); }
+  .slogan-text em { font-style: italic; color: var(--agro-deep); }
+  .slogan-card.primary .slogan-text em { color: var(--agro); }
+
+  .slogan-role {
+    font-size: 13px;
+    line-height: 1.55;
+    color: var(--ink);
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+
+  .slogan-card.primary .slogan-role {
+    color: var(--cream-warm);
+    border-top-color: rgba(245, 241, 228, 0.2);
+  }
+
+  .slogan-role strong { color: var(--moss-dark); font-weight: 600; }
+  .slogan-card.primary .slogan-role strong { color: var(--agro); }
+
+  /* FIRMAS */
+  .firmas {
+    background: var(--moss-dark);
+    color: var(--cream);
+    overflow: hidden;
+    position: relative;
+  }
+
+  .firmas::before {
+    content: '';
+    position: absolute;
+    top: -30%;
+    right: -10%;
+    width: 60%;
+    height: 160%;
+    background: radial-gradient(ellipse at center, rgba(175, 172, 76, 0.18) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .firmas .section-eyebrow { color: var(--cream-warm); }
+  .firmas .section-eyebrow .num { color: var(--agro); }
+  .firmas .section-eyebrow::after { background: rgba(245, 241, 228, 0.18); }
+  .firmas .section-title { color: var(--cream); }
+  .firmas .section-title em { color: var(--agro); }
+
+  .firmas-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+
+  .firmas-text {
+    font-family: 'Instrument Serif', serif;
+    font-size: 22px;
+    line-height: 1.5;
+    color: var(--cream);
+  }
+
+  .firmas-text p { margin-bottom: 24px; }
+
+  .firmas-text strong {
+    color: var(--agro);
+    font-weight: 400;
+    font-style: italic;
+  }
+
+  .firmas-pillars { display: flex; flex-direction: column; }
+
+  .pillar {
+    padding: 28px 0;
+    border-top: 1px solid rgba(245, 241, 228, 0.15);
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    gap: 24px;
+  }
+
+  .pillar:last-child { border-bottom: 1px solid rgba(245, 241, 228, 0.15); }
+
+  .pillar-num {
+    font-family: 'Instrument Serif', serif;
+    font-size: 36px;
+    line-height: 1;
+    color: var(--agro);
+    font-style: italic;
+  }
+
+  .pillar-title {
+    font-family: 'Instrument Serif', serif;
+    font-size: 22px;
+    line-height: 1.2;
+    color: var(--cream);
+    margin-bottom: 8px;
+  }
+
+  .pillar-desc {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--cream-warm);
+  }
+
+  /* RUTA */
+  .ruta { padding: 140px 0; }
+
+  .timeline { margin-top: 64px; position: relative; }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    top: 26px;
+    left: 0; right: 0;
+    height: 1px;
+    background: var(--line-strong);
+  }
+
+  .timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+    position: relative;
+  }
+
+  .timeline-item { position: relative; padding-top: 60px; }
+
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 0;
+    width: 14px; height: 14px;
+    background: var(--moss);
+    border: 3px solid var(--cream);
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px var(--moss);
+  }
+
+  .timeline-item.peak::before {
+    background: var(--agro);
+    box-shadow: 0 0 0 1px var(--agro-deep);
+  }
+
+  .timeline-period {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--bronze);
+    margin-bottom: 14px;
+  }
+
+  .timeline-title {
+    font-family: 'Instrument Serif', serif;
+    font-size: 26px;
+    line-height: 1.1;
+    color: var(--moss-dark);
+    margin-bottom: 14px;
+  }
+
+  .timeline-item.peak .timeline-title {
+    color: var(--agro-deep);
+    font-style: italic;
+  }
+
+  .timeline-desc { font-size: 14px; line-height: 1.6; color: var(--ink); }
+
+  /* FASES */
+  .fases {
+    background: var(--paper);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .fase-block { margin-bottom: 64px; }
+  .fase-block:last-child { margin-bottom: 0; }
+
+  .fase-head {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 40px;
+    align-items: end;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--line-strong);
+    margin-bottom: 48px;
+  }
+
+  .fase-head-left .tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--agro-deep);
+    margin-bottom: 16px;
+  }
+
+  .fase-head-left h3 {
+    font-family: 'Instrument Serif', serif;
+    font-weight: 400;
+    font-size: clamp(38px, 5vw, 56px);
+    line-height: 1;
+    color: var(--moss-dark);
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+  }
+
+  .fase-head-left h3 em { font-style: italic; color: var(--moss); }
+
+  .fase-head-left .sub {
+    font-family: 'Instrument Serif', serif;
+    font-size: 18px;
+    color: var(--bronze);
+    font-style: italic;
+  }
+
+  .fase-head-right { text-align: right; }
+
+  .fase-precio {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(48px, 6vw, 72px);
+    line-height: 0.95;
+    color: var(--moss-dark);
+    letter-spacing: -0.02em;
+  }
+
+  .fase-precio sup {
+    font-size: 0.32em;
+    color: var(--bronze);
+    vertical-align: top;
+    margin-left: 4px;
+    letter-spacing: 0.1em;
+  }
+
+  .fase-precio-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--bronze);
+    margin-top: 8px;
+  }
+
+  .entregables {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .entregable {
+    background: var(--cream);
+    border: 1px solid var(--line);
+    padding: 28px;
+    transition: all 0.3s ease;
+  }
+
+  .entregable:hover {
+    border-color: var(--agro-deep);
+    background: var(--paper);
+  }
+
+  .entregable-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--agro-deep);
+    letter-spacing: 0.15em;
+    margin-bottom: 14px;
+  }
+
+  .entregable-title {
+    font-family: 'Instrument Serif', serif;
+    font-size: 22px;
+    line-height: 1.15;
+    color: var(--moss-dark);
+    margin-bottom: 12px;
+    letter-spacing: -0.01em;
+  }
+
+  .entregable-desc { font-size: 14px; line-height: 1.6; color: var(--ink); }
+
+  /* ALCANCE */
+  .alcance { background: var(--cream); padding: 130px 0; }
+
+  .alcance-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    margin-top: 48px;
+  }
+
+  .alcance-col h4 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--line-strong);
+  }
+
+  .alcance-col.incluye h4 { color: var(--agro-deep); }
+  .alcance-col.no-incluye h4 { color: var(--bronze); }
+
+  .alcance-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .alcance-list li {
+    font-family: 'Instrument Serif', serif;
+    font-size: 18px;
+    line-height: 1.4;
+    color: var(--moss-dark);
+    padding-left: 28px;
+    position: relative;
+  }
+
+  .alcance-col.incluye .alcance-list li::before {
+    content: '+';
+    position: absolute;
+    left: 0; top: 0;
+    color: var(--agro-deep);
+    font-size: 22px;
+    font-weight: 600;
+  }
+
+  .alcance-col.no-incluye .alcance-list li::before {
+    content: '—';
+    position: absolute;
+    left: 0; top: 0;
+    color: var(--bronze);
+    font-weight: 600;
+  }
+
+  /* CRONOGRAMA Y TÉRMINOS */
+  .cronograma {
+    background: var(--cream);
+    padding: 130px 0;
+  }
+
+  .crono-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    margin-top: 56px;
+    align-items: start;
+  }
+
+  /* Calendario por semanas */
+  .weeks {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .week {
+    padding: 28px 0;
+    border-top: 1px solid var(--line-strong);
+    display: grid;
+    grid-template-columns: 90px 1fr auto;
+    gap: 24px;
+    align-items: start;
+  }
+
+  .week:last-child { border-bottom: 1px solid var(--line-strong); }
+
+  .week-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--bronze);
+    line-height: 1.5;
+    padding-top: 4px;
+  }
+
+  .week-content .week-title {
+    font-family: 'Instrument Serif', serif;
+    font-size: 22px;
+    color: var(--moss-dark);
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+
+  .week-content .week-title em {
+    font-style: italic;
+    color: var(--moss);
+  }
+
+  .week-content .week-desc {
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: var(--ink);
+  }
+
+  .week-pay {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    font-size: 16px;
+    color: var(--agro-deep);
+    text-align: right;
+    padding-top: 4px;
+    white-space: nowrap;
+  }
+
+  .week-pay.empty {
+    color: var(--bronze);
+    opacity: 0.5;
+  }
+
+  /* Términos */
+  .terminos {
+    background: var(--paper);
+    border: 1px solid var(--line-strong);
+    padding: 40px;
+  }
+
+  .terminos h3 {
+    font-family: 'Instrument Serif', serif;
+    font-size: 28px;
+    line-height: 1.15;
+    color: var(--moss-dark);
+    margin-bottom: 32px;
+    font-style: italic;
+  }
+
+  .termino-row {
+    padding: 18px 0;
+    border-top: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 16px;
+    align-items: baseline;
+  }
+
+  .termino-row:first-of-type { border-top: none; padding-top: 0; }
+  .termino-row:last-of-type { padding-bottom: 0; }
+
+  .termino-label {
+    font-size: 13px;
+    color: var(--ink);
+    line-height: 1.4;
+  }
+
+  .termino-label strong {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 17px;
+    color: var(--moss-dark);
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .termino-value {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--agro-deep);
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  /* CLÁUSULAS */
+  .clausulas-strip {
+    margin-top: 56px;
+    padding-top: 40px;
+    border-top: 1px solid var(--line-strong);
+  }
+
+  .clausulas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+
+  .clausula {
+    border-left: 2px solid var(--agro);
+    padding: 4px 0 4px 24px;
+  }
+
+  .clausula h5 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--bronze);
+    margin-bottom: 12px;
+  }
+
+  .clausula p {
+    font-family: 'Instrument Serif', serif;
+    font-size: 16px;
+    line-height: 1.45;
+    color: var(--moss-dark);
+  }
+
+  /* Mobile */
+  @media (max-width: 900px) {
+    .crono-grid {
+      grid-template-columns: 1fr;
+      gap: 48px;
+    }
+    .week {
+      grid-template-columns: 70px 1fr;
+      gap: 16px;
+    }
+    .week-pay {
+      grid-column: 1 / -1;
+      text-align: left;
+      padding-left: 86px;
+      padding-top: 0;
+      margin-top: 4px;
+    }
+    .terminos { padding: 28px 24px; }
+    .clausulas-grid {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+  }
+
+  /* CIERRE */
+  .cierre {
+    background: var(--earth);
+    color: var(--cream);
+    padding: 140px 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cierre::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 15% 30%, rgba(175, 172, 76, 0.12), transparent 45%),
+      radial-gradient(circle at 85% 80%, rgba(122, 101, 51, 0.18), transparent 45%);
+    pointer-events: none;
+  }
+
+  .cierre-content { position: relative; max-width: 920px; }
+
+  .cierre-statement {
+    font-family: 'Instrument Serif', serif;
+    font-weight: 400;
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 1.1;
+    color: var(--cream);
+    margin-bottom: 40px;
+    letter-spacing: -0.02em;
+  }
+
+  .cierre-statement em { font-style: italic; color: var(--agro); }
+
+  .cierre-deck {
+    font-family: 'Instrument Serif', serif;
+    font-size: 22px;
+    line-height: 1.5;
+    color: var(--cream-warm);
+    margin-bottom: 56px;
+    max-width: 720px;
+  }
+
+  .cta-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px 32px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  .btn-primary { background: var(--agro); color: var(--moss-dark); }
+  .btn-primary:hover { background: var(--cream); transform: translateX(4px); }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--cream);
+    border: 1px solid rgba(245, 241, 228, 0.3);
+  }
+  .btn-secondary:hover { border-color: var(--agro); color: var(--agro); }
+
+  .btn-arrow {
+    font-family: 'Instrument Serif', serif;
+    font-size: 22px;
+    font-style: italic;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--ink);
+    color: var(--cream-warm);
+    padding: 80px 0 32px;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(245, 241, 228, 0.12);
+  }
+
+  .footer-col h5 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--bronze-light);
+    margin-bottom: 16px;
+  }
+
+  .footer-credit {
+    font-family: 'Instrument Serif', serif;
+    font-size: 17px;
+    line-height: 1.55;
+    color: var(--cream);
+  }
+
+  .footer-credit strong {
+    font-weight: 400;
+    font-style: italic;
+    color: var(--agro);
+  }
+
+  .footer-disclaimer {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--cream-warm);
+  }
+
+  .footer-bottom {
+    padding-top: 32px;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--bronze);
+  }
+
+  /* REVEAL */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* MOBILE */
+  @media (max-width: 900px) {
+    .container { padding: 0 24px; }
+    .topbar { padding: 14px 24px; }
+    .topbar-right { font-size: 9px; gap: 8px; }
+    .topbar-left { font-size: 9px; }
+
+    .hero { padding: 110px 0 70px; min-height: auto; }
+    .hero-meta-top { flex-direction: column; gap: 12px; align-items: flex-start; }
+    .hero-info { grid-template-columns: 1fr 1fr; gap: 24px; }
+
+    section { padding: 80px 0; }
+
+    .sistema-grid,
+    .firmas-content,
+    .alcance-grid {
+      grid-template-columns: 1fr;
+      gap: 48px;
+    }
+
+    .slogans-grid { grid-template-columns: 1fr; gap: 16px; }
+    .slogan-text { font-size: 26px; min-height: auto; }
+
+    .timeline-grid { grid-template-columns: 1fr; gap: 32px; }
+    .timeline::before { display: none; }
+    .timeline-item {
+      padding-top: 0;
+      padding-left: 32px;
+      border-left: 1px solid var(--line-strong);
+    }
+    .timeline-item::before { top: 0; left: -8px; }
+
+    .fase-head {
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .fase-head-right { text-align: left; }
+
+    .entregables { grid-template-columns: 1fr; }
+
+    .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+    .footer-bottom { flex-direction: column; gap: 12px; }
+
+    .panel { padding: 28px 24px; }
+    .palette-row { grid-template-columns: 60px 1fr auto; gap: 14px; }
+    .swatch { width: 44px; height: 44px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-left">Documento Estratégico · v.01</div>
+  <div class="topbar-right">
+    <div class="topbar-dot"></div>
+    <span>Confidencial · Marquetalia 2027</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-meta-top">
+      <span>Preparado para · Leandro Arboleda Ospina</span>
+      <span>Abril 2026 · Caldas, Colombia</span>
+    </div>
+
+    <div class="lockup">
+      <div class="lockup-name-top">Leandro</div>
+      <div class="lockup-divider">
+        <div class="lockup-line"></div>
+        <div class="lockup-dot"></div>
+        <div class="lockup-line"></div>
+      </div>
+      <div class="lockup-name-bottom">Arboleda</div>
+      <div class="lockup-tagline">
+        <span>Marquetalia</span>
+        <span>·</span>
+        <span>2027</span>
+      </div>
+    </div>
+
+    <p class="hero-statement">
+      Este documento contiene la <em>arquitectura</em> de una candidatura.<br>
+      No describe un servicio: <span class="agro-mark">describe un camino</span> de dieciocho meses hacia la Alcaldía.
+    </p>
+
+    <div class="hero-info">
+      <div class="hero-info-item">
+        <span class="label">Aspiración</span>
+        <span class="value">Alcaldía de Marquetalia</span>
+      </div>
+      <div class="hero-info-item">
+        <span class="label">Periodo</span>
+        <span class="value">2028 — 2031</span>
+      </div>
+      <div class="hero-info-item">
+        <span class="label">Vía de aspiración</span>
+        <span class="value">Grupo Significativo de Ciudadanos</span>
+      </div>
+      <div class="hero-info-item">
+        <span class="label">Horizonte</span>
+        <span class="value">Octubre 2027</span>
+      </div>
+    </div>
+
+    <svg class="topo-deco" viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg" fill="none">
+      <path d="M 0 200 Q 100 180 200 195 T 400 200 T 600 195" stroke="#3D4A1F" stroke-width="0.8"/>
+      <path d="M 0 220 Q 100 200 200 215 T 400 220 T 600 215" stroke="#3D4A1F" stroke-width="0.8"/>
+      <path d="M 0 240 Q 100 220 200 235 T 400 240 T 600 235" stroke="#3D4A1F" stroke-width="0.8"/>
+      <path d="M 0 260 Q 100 240 200 255 T 400 260 T 600 255" stroke="#3D4A1F" stroke-width="0.8"/>
+      <path d="M 0 280 Q 100 260 200 275 T 400 280 T 600 275" stroke="#3D4A1F" stroke-width="0.8"/>
+    </svg>
+  </div>
+</section>
+
+<!-- SISTEMA VISUAL -->
+<section class="sistema">
+  <div class="container">
+    <div class="section-eyebrow"><span class="num">01</span> Sistema visual propuesto</div>
+    <h2 class="section-title">Una <em>identidad</em> que ya empieza<br>a construirse en este documento.</h2>
+
+    <p class="sistema-intro reveal">
+      Lo que está leyendo no es una propuesta tipográfica genérica. La paleta, las fuentes y el tratamiento del nombre que aparecen aquí son la base operativa del sistema visual de la candidatura. Si hay acuerdo sobre esta dirección, este documento se convierte en el primer activo de marca.
+    </p>
+
+    <div class="sistema-grid reveal">
+      <div class="panel">
+        <div class="panel-label">Paleta cromática</div>
+        <h3 class="panel-title">El verde agro,<br>aterrizado.</h3>
+
+        <div class="palette-stack">
+          <div class="palette-row">
+            <div class="swatch" style="background:#AFAC4C;"></div>
+            <div class="palette-info">
+              <div class="name">Agro principal</div>
+              <div class="role">Energía vital · Identidad campo</div>
+            </div>
+            <div class="palette-hex">#AFAC4C</div>
+          </div>
+          <div class="palette-row">
+            <div class="swatch" style="background:#3D4A1F;"></div>
+            <div class="palette-info">
+              <div class="name">Verde profundo</div>
+              <div class="role">Estructura · Autoridad</div>
+            </div>
+            <div class="palette-hex">#3D4A1F</div>
+          </div>
+          <div class="palette-row">
+            <div class="swatch" style="background:#F5F1E4;"></div>
+            <div class="palette-info">
+              <div class="name">Crema hueso</div>
+              <div class="role">Fondo · Respiración</div>
+            </div>
+            <div class="palette-hex">#F5F1E4</div>
+          </div>
+          <div class="palette-row">
+            <div class="swatch" style="background:#7A6533;"></div>
+            <div class="palette-info">
+              <div class="name">Bronce sobrio</div>
+              <div class="role">Detalle · Acento institucional</div>
+            </div>
+            <div class="palette-hex">#7A6533</div>
+          </div>
+          <div class="palette-row">
+            <div class="swatch" style="background:#2A2418;"></div>
+            <div class="palette-info">
+              <div class="name">Tierra oscura</div>
+              <div class="role">Contraste · Profundidad</div>
+            </div>
+            <div class="palette-hex">#2A2418</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-label">Sistema tipográfico</div>
+        <h3 class="panel-title">Tres familias<br>con un solo carácter.</h3>
+
+        <div class="typo-block">
+          <div class="typo-sample typo-1"><em>Leandro Arboleda</em></div>
+          <div class="typo-meta">Display · Instrument Serif · Italic</div>
+        </div>
+
+        <div class="typo-block">
+          <div class="typo-sample typo-2">Marquetalia merece coherencia, no improvisación.</div>
+          <div class="typo-meta">Cuerpo · Plus Jakarta Sans · Medium</div>
+        </div>
+
+        <div class="typo-block">
+          <div class="typo-sample typo-3">FIRMA · 27.10.2027 · MARQUETALIA</div>
+          <div class="typo-meta">Etiquetas · JetBrains Mono · Regular</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SISTEMA DE MENSAJE -->
+<section class="mensaje">
+  <div class="container">
+    <div class="section-eyebrow"><span class="num">02</span> Sistema de mensaje</div>
+    <h2 class="section-title">Una candidatura ganadora no usa una frase.<br>Usa <em>un sistema.</em></h2>
+
+    <p class="sistema-intro reveal">
+      Cada eslogan cumple una función distinta dentro de la campaña. Uno construye postura. Otro moviliza territorio. El tercero estructura cada propuesta concreta. Trabajando juntos, repiten el mensaje desde tres ángulos sin saturar al votante.
+    </p>
+
+    <div class="slogans-grid reveal">
+      <div class="slogan-card primary">
+        <div class="slogan-tier">
+          <span class="slogan-tier-num">Nivel 01</span>
+          <span>Eslogan madre</span>
+        </div>
+        <div class="slogan-text">Marquetalia no se promete.<br><em>Marquetalia se trabaja.</em></div>
+        <div class="slogan-role">
+          <strong>Función:</strong> Va en valla, camiseta, banner principal y cierre de cada video institucional. Es la postura del candidato. Marca distancia con cualquier discurso vacío.
+        </div>
+      </div>
+
+      <div class="slogan-card">
+        <div class="slogan-tier">
+          <span class="slogan-tier-num">Nivel 02</span>
+          <span>Eslogan de movilización</span>
+        </div>
+        <div class="slogan-text">Nuestra tierra.<br><em>Nuestro turno.</em></div>
+        <div class="slogan-role">
+          <strong>Función:</strong> Para eventos masivos, cierre de jornadas de firmas y momentos de épica colectiva. Es el que se grita en plaza. Convierte al votante en parte del nosotros.
+        </div>
+      </div>
+
+      <div class="slogan-card">
+        <div class="slogan-tier">
+          <span class="slogan-tier-num">Nivel 03</span>
+          <span>Eslogan plataforma</span>
+        </div>
+        <div class="slogan-text">Con la gente.<br>Con la palabra.<br><em>Con Marquetalia.</em></div>
+        <div class="slogan-role">
+          <strong>Función:</strong> Estructura cada pieza de propuesta concreta. <em>"Con la gente: por eso recorremos cada vereda. Con la palabra: por eso cumplimos. Con Marquetalia: por eso esta candidatura."</em>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VÍA POR FIRMAS -->
+<section class="firmas">
+  <div class="container">
+    <div class="section-eyebrow"><span class="num">03</span> Sobre la vía de aspiración</div>
+    <h2 class="section-title">Lanzarse por <em>firmas</em>, no es solo una vía.<br>Es una declaración política.</h2>
+
+    <div class="firmas-content reveal">
+      <div class="firmas-text">
+        <p>
+          Esta propuesta está diseñada específicamente para una candidatura por <strong>Grupo Significativo de Ciudadanos</strong>, camino que consideramos coherente con la postura de servicio que caracteriza a Leandro y con su distancia natural frente a la política tradicional.
+        </p>
+        <p>
+          La estrategia digital no solo construye figura pública: <strong>alimenta cada etapa del proceso</strong>, desde la conformación del comité inscriptor hasta la inscripción formal de la candidatura ante la Registraduría.
+        </p>
+        <p>
+          Cada firma recogida es un evento político en sí mismo. Cada veredita visitada es contenido. Cada inscriptor comprometido es activo de campaña.
+        </p>
+      </div>
+
+      <div class="firmas-pillars">
+        <div class="pillar">
+          <div class="pillar-num">i.</div>
+          <div>
+            <div class="pillar-title">Independencia narrativa</div>
+            <div class="pillar-desc">Leandro no le debe nada a ningún partido. Le debe a Marquetalia. Esa es la primera frase del relato y se sostiene sola.</div>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-num">ii.</div>
+          <div>
+            <div class="pillar-title">Movilización temprana</div>
+            <div class="pillar-desc">La recolección de firmas obliga a estar en territorio meses antes que cualquier rival de partido. Esa ventaja se traduce en reconocimiento real.</div>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-num">iii.</div>
+          <div>
+            <div class="pillar-title">Diferenciación operativa</div>
+            <div class="pillar-desc">Mientras los demás esperan avales, Leandro construye base ciudadana propia. Cuando lleguen las elecciones, ya tendrá una red de respaldo activa.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOJA DE RUTA -->
+<section class="ruta">
+  <div class="container">
+    <div class="section-eyebrow"><span class="num">04</span> Hoja de ruta</div>
+    <h2 class="section-title">Dieciocho meses divididos en cinco etapas.<br>Cada una con <em>objetivo, indicador y entregable</em>.</h2>
+
+    <div class="timeline reveal">
+      <div class="timeline-grid">
+        <div class="timeline-item">
+          <div class="timeline-period">21 días · Mayo 2026</div>
+          <h4 class="timeline-title">Fundación</h4>
+          <p class="timeline-desc">Identidad visual operativa, plataformas digitales activas, posicionamiento definido. Quedan listos los activos base.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-period">Mes 2 — 6 · 2026</div>
+          <h4 class="timeline-title">Presencia</h4>
+          <p class="timeline-desc">Construcción semana a semana de figura pública. Territorio y digital trabajan en conjunto. Primera red ciudadana activa.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-period">Mes 7 — 12 · 2026—27</div>
+          <h4 class="timeline-title">Reconocimiento</h4>
+          <p class="timeline-desc">Leandro pasa de ser ex-secretario a figura propia con voz propia. Inicio formal de proceso de firmas.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-period">Mes 13 — 17 · 2027</div>
+          <h4 class="timeline-title">Pre-campaña</h4>
+          <p class="timeline-desc">Activación intensiva, escalamiento de producción, alianzas territoriales digitales, inscripción formal.</p>
+        </div>
+        <div class="timeline-item peak">
+          <div class="timeline-period">Octubre 2027</div>
+          <h4 class="timeline-title">Alcaldía</h4>
+          <p class="timeline-desc">Llegamos a las urnas no como candidato emergente, sino como el alcalde que Marquetalia ya conoce.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FASES / INVERSIÓN -->
+<section class="fases">
+  <div class="container">
+    <div class="section-eyebrow"><span class="num">05</span> La inversión</div>
+    <h2 class="section-title">Dos fases. Cero letra chica.<br><em>Lo que se entrega y lo que cuesta.</em></h2>
+
+    <div class="fase-block reveal">
+      <div class="fase-head">
+        <div class="fase-head-left">
+          <div class="tag">Fase 01 · Pago único</div>
+          <h3>Arquitectura de <em>figura pública</em></h3>
+          <div class="sub">Las bases. Una sola vez. Operativo en tres semanas.</div>
+        </div>
+        <div class="fase-head-right">
+          <div class="fase-precio">$4.000.000<sup>COP</sup></div>
+          <div class="fase-precio-meta">21 días · 50% + 50%</div>
+        </div>
+      </div>
+
+      <div class="entregables">
+        <div class="entregable">
+          <div class="entregable-num">01 / 06</div>
+          <div class="entregable-title">Sistema visual político</div>
+          <div class="entregable-desc">Logotipo personal completo, cédula tipográfica, paleta primaria y secundaria, y un sistema de 8 plantillas matriciales auto-brandeables que cubren los formatos críticos: feed, story, reel cover, banner Facebook, header WhatsApp, comunicado, citación a evento y banner web.</div>
+        </div>
+        <div class="entregable">
+          <div class="entregable-num">02 / 06</div>
+          <div class="entregable-title">Brújula estratégica</div>
+          <div class="entregable-desc">Documento ejecutivo de 12 páginas con arquetipo definido, narrativa central, los 5 ejes temáticos de campaña, 20 mensajes núcleo memorizables, palabras propias, palabras prohibidas y manual de respuesta ante objeciones recurrentes. El activo más valioso de la fase.</div>
+        </div>
+        <div class="entregable">
+          <div class="entregable-num">03 / 06</div>
+          <div class="entregable-title">Plataforma web de figura pública</div>
+          <div class="entregable-desc">Sitio propio en dominio .com o .co con biografía, propuestas por ejes, hoja de vida pública, formulario de contacto ciudadano e integración con Google Analytics y Meta Pixel para medición de tráfico y campañas.</div>
+        </div>
+        <div class="entregable">
+          <div class="entregable-num">04 / 06</div>
+          <div class="entregable-title">Centro de Operaciones de Contenido</div>
+          <div class="entregable-desc">Espacio digital propio donde el equipo del candidato sube material crudo —videos del territorio, audios, fotos cotidianas— y el sistema de plantillas pre-configuradas aplica el branding de manera automática. Crece con la candidatura, no es un paquete cerrado.</div>
+        </div>
+        <div class="entregable">
+          <div class="entregable-num">05 / 06</div>
+          <div class="entregable-title">Centro de Atención Ciudadana</div>
+          <div class="entregable-desc">WhatsApp Business configurado con catálogo de propuestas, mensajes de bienvenida segmentados por tipo de contacto (vereda, gremio, prensa, ciudadanía), plantillas de respuesta aprobadas y enlace directo desde la plataforma web.</div>
+        </div>
+        <div class="entregable">
+          <div class="entregable-num">06 / 06</div>
+          <div class="entregable-title">Banco fotográfico inicial</div>
+          <div class="entregable-desc">Sesión fotográfica con dirección creativa propia en alianza con estudio fotográfico local de Marquetalia. Entrega de 30 a 40 imágenes finales con tratamiento cromático coherente con el sistema visual y aptas para uso en redes y plataforma web.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fase-block reveal">
+      <div class="fase-head">
+        <div class="fase-head-left">
+          <div class="tag">Fase 02 · Recurrente mensual</div>
+          <h3>Acompañamiento <em>estratégico</em></h3>
+          <div class="sub">No es manejo de redes. Es asesor digital propio, semana a semana.</div>
+        </div>
+        <div class="fase-head-right">
+          <div class="fase-precio">$1.500.000<sup>COP</sup></div>
+          <div class="fase-precio-meta">Mensual · Mínimo 6 meses</div>
+        </div>
+      </div>
+
+      <div class="entregables">
+        <div class="entregable">
+          <div class="entregable-num">01 / 07</div>
+          <div class="entregable-title">Comité Digital quincenal</div>
+          <div class="entregable-desc">Reunión de noventa minutos cada quince días con agenda fija: lectura de coyuntura, calendario de las próximas dos semanas, decisiones de mensaje, revisión de métricas y ajustes estratégicos.</div>
+        </div>
+        <div class="entregable">
+          <div class="entregable-num">02 / 07</div>
+          <div class="entregable-title">Dirección editorial semanal</div>
+          <div class="entregable-desc">Cada lunes: briefing detallado para el equipo interno con qué publicar, en qué red, a qué hora, con qué copy y qué llamado a la acción. Entregado en plantilla compartida sobre el Centro de Operaciones de Contenido.</div>
+        </div>
+        <div class="entregable">
+          <div class="entregable-num">03 / 07</div>
+          <div class="entregable-title">Curaduría editorial del contenido producido</div>
+          <div class="entregable-desc">Revisión, ajuste y aprobación final del material que produce el equipo interno antes de publicación. Aseguramos coherencia con el sistema visual y narrativo, sin sustituir la operación diaria del equipo del candidato.</div>
+        </div>
+        <div class="entregable">
+          <div class="entregable-num">04 / 07</div>
+          <div class="entregable-title">Escucha digital territorial</div>
+          <div class="entregable-desc">Monitoreo semanal de menciones de Leandro, del alcalde actual, de potenciales rivales y de temas críticos de Marquetalia: vía oriental, café, salud, juventud, seguridad. Reporte sintético los viernes.</div>
+        </div>
+        <div class="entregable">
+          <div class="entregable-num">05 / 07</div>
+          <div class="entregable-title">Protocolo de respuesta rápida</div>
+          <div class="entregable-desc">Disponibilidad de cuatro horas máximo ante coyunturas, con árbol de decisión predefinido y borradores de comunicado por tipología de crisis: ataque personal, ataque a propuesta, hecho noticioso, error propio.</div>
+        </div>
+        <div class="entregable">
+          <div class="entregable-num">06 / 07</div>
+          <div class="entregable-title">Asesoría editorial política</div>
+          <div class="entregable-desc">Revisión y curaduría de cada intervención pública —entrevistas, declaraciones, comunicados, posts personales— antes de salir a circulación. Cero improvisación en momentos críticos.</div>
+        </div>
+        <div class="entregable">
+          <div class="entregable-num">07 / 07</div>
+          <div class="entregable-title">Informe Ejecutivo Mensual</div>
+          <div class="entregable-desc">Documento de ocho páginas con crecimiento por red, top diez piezas del mes, sentimiento de la conversación, análisis de competencia digital y decisiones estratégicas para el mes siguiente.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CRONOGRAMA Y TÉRMINOS COMERCIALES -->
+<section class="cronograma">
+  <div class="container">
+    <div class="section-eyebrow"><span class="num">06</span> Cronograma y términos</div>
+    <h2 class="section-title">21 días para tener todo operativo.<br><em>Sin estirar, sin improvisar.</em></h2>
+
+    <div class="crono-grid reveal">
+      <div class="weeks">
+        <div class="week">
+          <div class="week-tag">Día<br>01 — 07</div>
+          <div class="week-content">
+            <div class="week-title">Semana 1 · <em>Estrategia</em></div>
+            <div class="week-desc">Firma de acuerdo. Sesión estratégica inicial de 90 minutos con Leandro. Definición de arquetipo, ejes narrativos y dirección visual. Brújula estratégica en construcción.</div>
+          </div>
+          <div class="week-pay">$2.000.000<br>anticipo</div>
+        </div>
+
+        <div class="week">
+          <div class="week-tag">Día<br>08 — 14</div>
+          <div class="week-content">
+            <div class="week-title">Semana 2 · <em>Identidad</em></div>
+            <div class="week-desc">Sistema visual completo: logotipo, paleta, tipografía y 8 plantillas matriciales. Sesión fotográfica con estudio local de Marquetalia. Brújula estratégica entregada.</div>
+          </div>
+          <div class="week-pay empty">—</div>
+        </div>
+
+        <div class="week">
+          <div class="week-tag">Día<br>15 — 21</div>
+          <div class="week-content">
+            <div class="week-title">Semana 3 · <em>Operación</em></div>
+            <div class="week-desc">Plataforma web operativa con dominio activado. Centro de Atención Ciudadana configurado. Centro de Operaciones de Contenido entregado. Capacitación de 2 horas al equipo interno.</div>
+          </div>
+          <div class="week-pay">$2.000.000<br>contra entrega</div>
+        </div>
+      </div>
+
+      <div class="terminos">
+        <h3>Términos<br>comerciales</h3>
+
+        <div class="termino-row">
+          <div class="termino-label">
+            <strong>Anticipo de arranque</strong>
+            A la firma del acuerdo. Habilita el inicio inmediato de la fase.
+          </div>
+          <div class="termino-value">50% · $2.000.000</div>
+        </div>
+
+        <div class="termino-row">
+          <div class="termino-label">
+            <strong>Pago contra entrega</strong>
+            Al cierre de la Semana 3. Validación del paquete completo.
+          </div>
+          <div class="termino-value">50% · $2.000.000</div>
+        </div>
+
+        <div class="termino-row">
+          <div class="termino-label">
+            <strong>Fase 02 mensual</strong>
+            Pago anticipado dentro de los primeros 5 días del mes. Vigencia mínima 6 meses.
+          </div>
+          <div class="termino-value">$1.500.000 / mes</div>
+        </div>
+
+        <div class="termino-row">
+          <div class="termino-label">
+            <strong>Revisiones incluidas</strong>
+            Dos rondas por entregable creativo. Adicionales se cotizan aparte.
+          </div>
+          <div class="termino-value">2 rondas</div>
+        </div>
+
+        <div class="termino-row">
+          <div class="termino-label">
+            <strong>Forma de pago</strong>
+            Transferencia bancaria. Factura electrónica emitida por cada pago.
+          </div>
+          <div class="termino-value">Bancolombia · PSE</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="clausulas-strip reveal">
+      <div class="clausulas-grid">
+        <div class="clausula">
+          <h5>Cláusula i · Equipo interno</h5>
+          <p>Esta propuesta está diseñada para trabajar en complemento con el equipo interno del candidato, no para reemplazarlo. Operan ellos, dirigimos nosotros.</p>
+        </div>
+        <div class="clausula">
+          <h5>Cláusula ii · Confidencialidad</h5>
+          <p>Toda información estratégica, narrativa y operativa intercambiada durante el acuerdo se trata bajo reserva absoluta. Antes y después de cualquier decisión.</p>
+        </div>
+        <div class="clausula">
+          <h5>Cláusula iii · Exclusividad territorial</h5>
+          <p>Mientras dure este acuerdo, no asesoramos a ningún otro candidato a la Alcaldía de Marquetalia. La concentración del foco también es valor entregado.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ALCANCE -->
+<section class="alcance">
+  <div class="container">
+    <div class="section-eyebrow"><span class="num">07</span> Alcance del acuerdo</div>
+    <h2 class="section-title">Claridad desde el primer día.<br><em>Lo que cubre, y lo que no.</em></h2>
+
+    <div class="alcance-grid reveal">
+      <div class="alcance-col incluye">
+        <h4>Cubre</h4>
+        <ul class="alcance-list">
+          <li>Construcción digital de figura pública</li>
+          <li>Estrategia de mensaje y narrativa política</li>
+          <li>Producción editorial de contenidos en redes</li>
+          <li>Asesoría editorial en intervenciones públicas</li>
+          <li>Acompañamiento estratégico semanal</li>
+          <li>Monitoreo de conversación y respuesta a crisis</li>
+          <li>Soporte digital en la activación del proceso de firmas</li>
+        </ul>
+      </div>
+      <div class="alcance-col no-incluye">
+        <h4>No cubre</h4>
+        <ul class="alcance-list">
+          <li>Pauta paga digital · presupuesto y operación aparte</li>
+          <li>Producción audiovisual completa de campaña electoral</li>
+          <li>Gestión de prensa tradicional y vocería ante medios</li>
+          <li>Asesoría jurídica electoral</li>
+          <li>Logística de eventos físicos en territorio</li>
+          <li>Material POP impreso · vallas, volantes, gorras</li>
+          <li>Operación de la recolección física de firmas</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CIERRE -->
+<section class="cierre">
+  <div class="container">
+    <div class="cierre-content reveal">
+      <h2 class="cierre-statement">
+        Esto no es un proveedor.<br>
+        Es una <em>sociedad estratégica</em><br>
+        de aquí a 2027.
+      </h2>
+      <p class="cierre-deck">
+        El paso siguiente es una conversación, no una firma. Si lo que ha leído tiene sentido, ajustamos lo que haya que ajustar y arrancamos. La candidatura empieza el día que decidamos empezarla.
+      </p>
+
+      <div class="cta-buttons">
+        <a href="https://wa.me/573000000000?text=Hola%20Lex%2C%20le%C3%AD%20la%20propuesta%20y%20quiero%20conversar." class="btn btn-primary">
+          <span>Conversemos por WhatsApp</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <a href="mailto:hola@lexrodriguez.co?subject=Propuesta%20Leandro%20Arboleda" class="btn btn-secondary">
+          <span>Escribir por correo</span>
+          <span class="btn-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Detrás del documento</h5>
+        <div class="footer-credit">
+          <strong>Lex Rodríguez.</strong> Estratega digital con más de quince años de experiencia en construcción de marca. Trayectoria con Cruz Verde, Sony Colombia, Avianca, Claro y Enel. Esta propuesta es resultado de ese recorrido aplicado a un proyecto político serio.
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Notas</h5>
+        <div class="footer-disclaimer">
+          Documento confidencial preparado exclusivamente para Leandro Arboleda Ospina. Los valores presentados están en pesos colombianos y no incluyen IVA. Validez de la propuesta: 30 días desde la fecha de envío.
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 · Documento estratégico v.01</span>
+      <span>La Dorada · Caldas · Colombia</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -80px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
